@@ -1,0 +1,64 @@
+:root {
+    --bg: #FBEDE3;
+    --panel: #FFF9F3;
+    --ink: #4A3B35;
+    --accent: #5F7A5A;
+    --accent-tint: #E7EDE3;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: var(--bg);
+    color: var(--ink);
+    font-family: Georgia, serif;
+    line-height: 1.6;
+}
+
+.page {
+    max-width: 520px;
+    margin: 0 auto;
+    padding: 72px 24px;
+    text-align: center;
+}
+
+h1 {
+    font-style: italic;
+    margin: 0 0 24px;
+}
+
+#get-joke {
+    font-family: inherit;
+    font-weight: bold;
+    font-size: 1rem;
+    color: var(--accent);
+    background-color: var(--accent-tint);
+    border: none;
+    border-radius: 999px;
+    padding: 10px 28px;
+    cursor: pointer;
+}
+
+#get-joke:hover {
+    background-color: var(--accent);
+    color: var(--panel);
+}
+
+#joke-box {
+    margin-top: 32px;
+}
+
+#joke-box h2 {
+    font-size: 1.25rem;
+    font-weight: normal;
+    margin: 0 0 8px;
+}
+
+#joke-box p {
+    margin: 0;
+    color: var(--accent);
+    font-style: italic;
+}

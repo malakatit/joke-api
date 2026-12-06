@@ -1,0 +1,8 @@
+### Variables
+@url = http://localhost:3000
+
+### Home page
+GET {{url}}/
+
+### Random joke
+GET {{url}}/api/v1/random-joke
